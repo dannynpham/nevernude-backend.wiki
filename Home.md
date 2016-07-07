@@ -1,6 +1,6 @@
 Welcome to the NeverNude-Backend wiki! 
 
-Team NeverNude
+# Team NeverNude
 
 Danny Pham
 
@@ -10,14 +10,17 @@ Maeve Tierney
 
 Mandy McDorman
 
-nevernude-backend
+
+## nevernude-backend
 
 DBC final project!
 
-Heroku
+
+## Heroku
 
 https://nevernude.herokuapp.com/
 
-Trello
+
+## Trello
 
 https://trello.com/b/w5BFEaWG/nevernude
