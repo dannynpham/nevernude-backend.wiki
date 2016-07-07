@@ -1,5 +1,3 @@
-Welcome to the NeverNude-Backend wiki! 
-
 # Team NeverNude
 
 Danny Pham
